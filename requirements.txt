@@ -1,0 +1,15 @@
+numpy
+pandas
+scikit-learn
+torch
+networkx
+faiss-cpu
+langgraph
+langchain-openai
+openai
+psycopg[binary]
+fastapi
+uvicorn
+streamlit
+httpx
+pytest
