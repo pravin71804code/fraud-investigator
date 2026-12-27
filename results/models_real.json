@@ -1,1 +1,81 @@
-#
+{
+  "split_sizes": {
+    "train": {
+      "payments": 170885,
+      "fraud": 360
+    },
+    "val": {
+      "payments": 56961,
+      "fraud": 57
+    },
+    "test": {
+      "payments": 56961,
+      "fraud": 75
+    }
+  },
+  "models": {
+    "logistic_regression": {
+      "mean": {
+        "pr_auc": 0.7769,
+        "roc_auc": 0.9818,
+        "precision": 0.9608,
+        "recall": 0.6533,
+        "f1": 0.7778,
+        "false_positive_rate": 0.0,
+        "tp": 49.0,
+        "fp": 2.0,
+        "fn": 26.0,
+        "tn": 56884.0,
+        "threshold": 1.0,
+        "val_pr_auc": 0.7562
+      },
+      "std": {
+        "pr_auc": 0.0,
+        "roc_auc": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positive_rate": 0.0,
+        "tp": 0.0,
+        "fp": 0.0,
+        "fn": 0.0,
+        "tn": 0.0,
+        "threshold": 0.0,
+        "val_pr_auc": 0.0
+      },
+      "runs": 1
+    },
+    "pytorch_mlp": {
+      "mean": {
+        "pr_auc": 0.7964,
+        "roc_auc": 0.9769,
+        "precision": 0.9457,
+        "recall": 0.6747,
+        "f1": 0.7857,
+        "false_positive_rate": 0.0001,
+        "tp": 50.6,
+        "fp": 3.2,
+        "fn": 24.4,
+        "tn": 56882.8,
+        "threshold": 0.9883,
+        "val_pr_auc": 0.7673
+      },
+      "std": {
+        "pr_auc": 0.0148,
+        "roc_auc": 0.0069,
+        "precision": 0.056,
+        "recall": 0.0322,
+        "f1": 0.0199,
+        "false_positive_rate": 0.0001,
+        "tp": 2.4166,
+        "fp": 3.4871,
+        "fn": 2.4166,
+        "tn": 3.4871,
+        "threshold": 0.0086,
+        "val_pr_auc": 0.0072
+      },
+      "runs": 10
+    }
+  },
+  "dataset": "ULB credit card fraud (public, real)"
+}

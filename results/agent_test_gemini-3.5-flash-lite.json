@@ -1,0 +1,100 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "split": "test",
+  "cases_finished": 48,
+  "cases_planned": 48,
+  "configurations": {
+    "A": {
+      "cases": 48.0,
+      "decision_accuracy": 0.5,
+      "accuracy_on_approve": 0.688,
+      "accuracy_on_hold": 0.188,
+      "accuracy_on_block": 0.625,
+      "missed_rate": 0.25,
+      "false_alarm_rate": 0.312,
+      "evidence_completeness": 0.641,
+      "evidence_supported": 0.954,
+      "median_seconds": 1.5,
+      "mean_tokens_in": 830.896,
+      "mean_tokens_out": 163.312,
+      "mean_cost_inr": 0.061085,
+      "invalid_reports": 0.0
+    },
+    "B": {
+      "cases": 48.0,
+      "decision_accuracy": 0.771,
+      "accuracy_on_approve": 0.875,
+      "accuracy_on_hold": 0.938,
+      "accuracy_on_block": 0.5,
+      "missed_rate": 0.062,
+      "false_alarm_rate": 0.125,
+      "evidence_completeness": 0.719,
+      "evidence_supported": 0.906,
+      "median_seconds": 2.17,
+      "mean_tokens_in": 1974.062,
+      "mean_tokens_out": 207.729,
+      "mean_cost_inr": 0.10326,
+      "invalid_reports": 0.0
+    },
+    "C": {
+      "cases": 48.0,
+      "decision_accuracy": 0.521,
+      "accuracy_on_approve": 0.5,
+      "accuracy_on_hold": 0.312,
+      "accuracy_on_block": 0.75,
+      "missed_rate": 0.094,
+      "false_alarm_rate": 0.5,
+      "evidence_completeness": 0.891,
+      "evidence_supported": 0.937,
+      "median_seconds": 1.795,
+      "mean_tokens_in": 1157.833,
+      "mean_tokens_out": 200.708,
+      "mean_cost_inr": 0.078881,
+      "invalid_reports": 0.0
+    },
+    "D": {
+      "cases": 48.0,
+      "decision_accuracy": 0.854,
+      "accuracy_on_approve": 0.938,
+      "accuracy_on_hold": 0.938,
+      "accuracy_on_block": 0.688,
+      "missed_rate": 0.031,
+      "false_alarm_rate": 0.062,
+      "evidence_completeness": 0.833,
+      "evidence_supported": 0.953,
+      "median_seconds": 2.245,
+      "mean_tokens_in": 2175.062,
+      "mean_tokens_out": 229.25,
+      "mean_cost_inr": 0.11386,
+      "invalid_reports": 0.0
+    }
+  },
+  "risk_score_only_accuracy": 0.604,
+  "gains": {
+    "B over A": {
+      "accuracy_gain": 0.271,
+      "low": 0.104,
+      "high": 0.438
+    },
+    "C over A": {
+      "accuracy_gain": 0.021,
+      "low": -0.167,
+      "high": 0.208
+    },
+    "D over A": {
+      "accuracy_gain": 0.354,
+      "low": 0.188,
+      "high": 0.521
+    },
+    "D over B": {
+      "accuracy_gain": 0.083,
+      "low": -0.042,
+      "high": 0.208
+    },
+    "D over C": {
+      "accuracy_gain": 0.333,
+      "low": 0.167,
+      "high": 0.5
+    }
+  }
+}

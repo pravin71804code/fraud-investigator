@@ -1,0 +1,24 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "split": "dev",
+  "configurations": {
+    "D": {
+      "cases": 18.0,
+      "decision_accuracy": 0.889,
+      "accuracy_on_approve": 0.833,
+      "accuracy_on_hold": 1.0,
+      "accuracy_on_block": 0.833,
+      "missed_rate": 0.0,
+      "false_alarm_rate": 0.167,
+      "evidence_completeness": 0.806,
+      "evidence_supported": 0.923,
+      "median_seconds": 2.265,
+      "mean_tokens_in": 2145.889,
+      "mean_tokens_out": 229.444,
+      "mean_cost_inr": 0.113092,
+      "invalid_reports": 0.0
+    }
+  },
+  "risk_score_only_accuracy": 0.611,
+  "gains": {}
+}
